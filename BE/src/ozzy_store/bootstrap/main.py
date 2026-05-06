@@ -2,10 +2,10 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from ozzy_store.configs.settings import get_application_settings
 from ozzy_store.configs.constants import API_PREFIX
-# from ozzy_store.routes import chat
+from ozzy_store.routes import assignments  # Import the new routes
 
 
-class IATozzy_store:
+class OzzyStore:
     def __init__(self):
         """Initialize Main"""
         self.settings = get_application_settings()
@@ -33,14 +33,9 @@ class IATozzy_store:
 
     def load_routes(self, app: FastAPI) -> None:
         """Add routes to the app"""
-        pass
-        # app.include_router(chat.router, prefix=f"{API_PREFIX}/chat")
-
-    def app_context(self):
-        pass
-
-    def init_database(self):
-        pass
+        app.include_router(
+            assignments.router, prefix=f"{API_PREFIX}/assignments", tags=["assignments"]
+        )
 
 
-app = IATozzy_store().initialize_app()
+app = OzzyStore().initialize_app()
