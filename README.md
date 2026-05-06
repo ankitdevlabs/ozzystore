@@ -60,3 +60,8 @@ Run the Next.js development server
 bash
 pnpm run dev
 📝 Note: The frontend will start at http://localhost:3000
+```
+<img width="1512" height="982" alt="image" src="https://github.com/user-attachments/assets/9b5743a3-47a3-4948-9a9c-fca6476f0efb" />
+<img width="1512" height="982" alt="image" src="https://github.com/user-attachments/assets/f79a3013-8ee9-46f8-bdbe-64a6964f0933" />
+<img width="1512" height="982" alt="image" src="https://github.com/user-attachments/assets/ac507826-66d9-4491-87af-a8ce23d3a8a2" />
+<img width="1512" height="982" alt="image" src="https://github.com/user-attachments/assets/1abbdcc7-2ce2-436d-805f-a863fe1ca82c" />
