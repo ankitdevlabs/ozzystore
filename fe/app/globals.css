@@ -1,30 +1,42 @@
-@import "tailwindcss/preflight";
-@tailwind utilities;
-@tailwind utilities;
+/* globals.css */
+@import "tailwindcss";
 
 :root {
-  --primary: #6512E3;
-  --secondary: #000000;
-  --tertiary: #7D00C4;
-  --gray: #74777F;
+  --primary: #4f46e5;
+  --secondary: #0f172a;
+  --accent: #06b6d4;
+  --success: #10b981;
 }
 
 body {
-  background: linear-gradient(135deg, var(--primary) 0%, var(--tertiary) 100%);
-  min-height: 100vh;
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
 }
 
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+/* Custom scrollbar for recent assignments */
+.overflow-y-auto::-webkit-scrollbar {
+  width: 6px;
 }
 
-.fade-in {
-  animation: fadeIn 0.5s ease;
+.overflow-y-auto::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 10px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Add to globals.css */
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+  animation: spin-slow 3s linear infinite;
 }
