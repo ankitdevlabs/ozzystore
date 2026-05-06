@@ -22,7 +22,7 @@ A magical full-stack application that helps teachers create personalized learnin
 
 ### Prerequisites
 
-- **Python 3.8+** with Poetry
+- **Python 3.12+** with Poetry
 - **Node.js 18+** with pnpm
 - Git (optional)
 
