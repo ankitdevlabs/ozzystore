@@ -24,46 +24,39 @@ A magical full-stack application that helps teachers create personalized learnin
 
 - **Python 3.12+** with Poetry
 - **Node.js 18+** with pnpm
-- Git (optional)
 
-### Backend Setup (FastAPI)
+### Setup
 
-1. **Navigate to backend directory**
 ```bash
 cd BE
-```
+Install dependencies with Poetry
 
-###Install dependencies with Poetry
-```
+bash
 poetry install
-```
-BE server
-```
+Run the FastAPI server
+
+bash
 poetry run cli webapi serve
-```
-
-The backend server will start at http://localhost:9000
-
-📝 Note: The backend uses JSON file storage. First run will automatically create ozzy_store/data.json with sample data.
-
+📝 Note: The backend server will start at http://localhost:9000
 
 Frontend Setup (Next.js)
 Navigate to frontend directory
 
-```cd frontend```
+bash
+cd frontend
+Install dependencies with pnpm
 
-###Install dependencies with pnpm
-```pnpm install```
-
-
+bash
+pnpm install
 Set up environment variables
 
 Create a .env file in the frontend root:
-```NEXT_PUBLIC_API_URL=http://localhost:9000/api/v1/assignments
+
+env
+NEXT_PUBLIC_API_URL=http://localhost:9000/api/v1/assignments
 NEXT_PUBLIC_TEACHER_ID=24234-234324
-```
+Run the Next.js development server
 
-####Run the Next.js development server
-```pnpm run dev
-```
-
+bash
+pnpm run dev
+📝 Note: The frontend will start at http://localhost:3000
