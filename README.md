@@ -37,6 +37,10 @@ cd BE
 ```
 poetry install
 ```
+BE server
+```
+poetry run cli webapi serve
+```
 
 The backend server will start at http://localhost:9000
 
